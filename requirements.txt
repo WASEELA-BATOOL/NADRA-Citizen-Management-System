@@ -1,0 +1,6 @@
+# NADRA Citizen Management System - Python dependencies
+# -----------------------------------------------------
+# This project uses only the Python standard library
+# (http.server + sqlite3), so no external packages are required.
+# The file is kept so that run.bat / main.py setup and future
+# dependencies work in the standard professional way.
